@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Braseiro — Painel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="app-body">
+  <div class="app-shell">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <div class="brand brand-compact">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div class="brand-text">
+            <span class="brand-name">BRASEIRO</span>
+            <span class="brand-sub">Gestão de Restaurante</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <button class="nav-item" data-view="dashboard" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-view="cardapio">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 2v9a3 3 0 0 0 6 0V2M9 2v20M17 2c-2 1-2 4-2 6s0 3 2 3 2-1 2-3-0-5-2-6Zm0 9v11"/></svg>
+          <span>Cardápio</span>
+        </button>
+        <button class="nav-item" data-view="mesas">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="9" width="16" height="6" rx="1.5"/><path d="M2 9v6M22 9v6M7 15v4M17 15v4"/></svg>
+          <span>Mesas</span>
+        </button>
+        <button class="nav-item" data-view="pedidos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"/><path d="M14 2v5h5M8 13h8M8 17h5"/></svg>
+          <span>Pedidos</span>
+        </button>
+        <button class="nav-item" data-view="cozinha">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 13h16l-1.5 7h-13L4 13Z"/><path d="M7 13c0-4 2-7 5-9 3 2 5 5 5 9"/></svg>
+          <span>Cozinha</span>
+        </button>
+        <button class="nav-item" data-view="caixa">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>
+          <span>Caixa</span>
+        </button>
+        <button class="nav-item" data-view="historico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>
+          <span>Histórico</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="user-card">
+          <div class="user-avatar" id="user-avatar">--</div>
+          <div class="user-info">
+            <span class="user-name" id="user-name">—</span>
+            <span class="user-role" id="user-role">—</span>
+          </div>
+        </div>
+        <button class="btn btn-ghost btn-block" id="logout-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>
+          <span>Sair</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Conteúdo principal -->
+    <div class="main-area">
+      <header class="topbar">
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Abrir menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+        <div class="topbar-title">
+          <h1 id="view-title">Dashboard</h1>
+          <span id="view-subtitle">Visão geral da operação</span>
+        </div>
+        <div class="topbar-clock" id="topbar-clock"></div>
+      </header>
+
+      <main class="view-container" id="view-container">
+
+        <!-- DASHBOARD -->
+        <section class="view" id="view-dashboard" data-view="dashboard"></section>
+
+        <!-- CARDÁPIO -->
+        <section class="view" id="view-cardapio" data-view="cardapio" hidden></section>
+
+        <!-- MESAS -->
+        <section class="view" id="view-mesas" data-view="mesas" hidden></section>
+
+        <!-- PEDIDOS -->
+        <section class="view" id="view-pedidos" data-view="pedidos" hidden></section>
+
+        <!-- COZINHA -->
+        <section class="view" id="view-cozinha" data-view="cozinha" hidden></section>
+
+        <!-- CAIXA -->
+        <section class="view" id="view-caixa" data-view="caixa" hidden></section>
+
+        <!-- HISTÓRICO -->
+        <section class="view" id="view-historico" data-view="historico" hidden></section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Camada de modais -->
+  <div class="modal-layer" id="modal-layer" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-box" id="modal-box"></div>
+  </div>
+
+  <!-- Notificações toast -->
+  <div class="toast-stack" id="toast-stack"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

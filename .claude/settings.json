@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --check js/storage.js)",
+      "Bash(node --check js/login.js)",
+      "Bash(node --check js/app.js)",
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(npx --yes playwright --version)",
+      "Bash(mkdir -p \"C:/Users/Lucas/AppData/Local/Temp/claude/c--Users-Lucas-Desktop-portifolio--restaurante/86f42e9a-e97d-4b14-a004-58b41ede34ea/scratchpad/pwtest\")",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(npx playwright *)",
+      "Bash(node -e ' *)",
+      "Bash(node e2e.js)"
+    ]
+  }
+}

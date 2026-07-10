@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Braseiro — Acesso ao Sistema</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="login-body">
+  <div class="login-screen">
+    <div class="login-panel">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div class="brand-text">
+          <span class="brand-name">BRASEIRO</span>
+          <span class="brand-sub">Sistema de Gestão</span>
+        </div>
+      </div>
+
+      <form id="login-form" class="login-form" novalidate>
+        <h1>Entrar</h1>
+        <p class="login-hint-text">Acesse com suas credenciais para gerenciar o restaurante.</p>
+
+        <div class="field">
+          <label for="username">Usuário</label>
+          <input type="text" id="username" name="username" autocomplete="username" placeholder="seu.usuario" />
+        </div>
+
+        <div class="field">
+          <label for="password">Senha</label>
+          <div class="password-wrap">
+            <input type="password" id="password" name="password" autocomplete="current-password" placeholder="••••••••" />
+            <button type="button" id="toggle-password" class="icon-btn" aria-label="Mostrar senha" tabindex="-1">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="login-error" class="login-error" hidden></div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="login-submit">
+          <span>Acessar Painel</span>
+        </button>
+
+        <div class="demo-box">
+          <span class="demo-title">Acesso de demonstração</span>
+          <span>admin / admin123 &nbsp;·&nbsp; garcom / 123456</span>
+        </div>
+      </form>
+    </div>
+
+    <div class="login-side" aria-hidden="true">
+      <div class="side-content">
+        <span class="side-tag">Gestão completa</span>
+        <h2>Cardápio, mesas, cozinha e caixa em um só lugar.</h2>
+        <ul class="side-list">
+          <li>Controle de mesas em tempo real</li>
+          <li>Painel da cozinha por status de preparo</li>
+          <li>Fechamento de caixa simplificado</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
